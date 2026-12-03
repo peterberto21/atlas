@@ -1,0 +1,126 @@
+{
+  "USA": {
+    "fame": 1,
+    "landscape": "plains",
+    "waters": ["Oceano Atlantico", "Oceano Pacifico", "Golfo del Messico", "Oceano Artico"],
+    "mountains": ["Montagne Rocciose (in parte)", "Appalachi", "Sierra Nevada", "Catena delle Cascate"],
+    "rivers": ["Mississippi", "Missouri", "Colorado", "Columbia", "Ohio"],
+    "lakes": ["Lago Michigan", "Grande Lago Salato", "Lago Tahoe", "Lago Superiore (confine)"],
+    "islands": ["Hawaii", "Long Island", "Isola di Kodiak"],
+    "cities": ["New York", "Los Angeles", "Chicago", "Houston"],
+    "scripts": ["alfabeto latino"],
+    "colonial": { "ruler": "Regno Unito", "independence": 1776, "colonizer": true },
+    "history": [
+      { "y": 1776, "text": "I delegati di tredici colonie proclamano a Filadelfia la separazione dalla corona britannica." },
+      { "y": 1803, "text": "L'acquisto di un vasto territorio dalla Francia, a ovest del grande fiume, ne raddoppia circa l'estensione." },
+      { "y": 1969, "text": "La missione Apollo 11 porta i primi uomini sulla Luna." }
+    ],
+    "culture": [
+      "Sul Monte Rushmore, nel Sud Dakota, sono scolpiti i volti di quattro presidenti.",
+      "Il jazz nasce a New Orleans tra fine Ottocento e inizio Novecento.",
+      "Il quarto giovedì di novembre si celebra il Giorno del Ringraziamento con il tacchino.",
+      "Il cinema ha qui la sua capitale mondiale, con il quartiere di Hollywood a Los Angeles."
+    ],
+    "resources": ["petrolio e gas naturale (anche da scisti)", "mais e soia", "carbone"],
+    "sectors": ["tecnologia e servizi digitali", "finanza", "aerospaziale e difesa"],
+    "special": [
+      "È una repubblica federale di 50 stati e un distretto federale; due stati non sono contigui al resto del territorio.",
+      "Condivide con il vicino settentrionale il più lungo confine terrestre del mondo tra due Paesi.",
+      "La bandiera ha 13 strisce, per le colonie originarie, e 50 stelle."
+    ],
+    "confusedWith": ["CAN", "MEX"]
+  },
+  "CAN": {
+    "fame": 1,
+    "landscape": "taiga",
+    "waters": ["Oceano Atlantico", "Oceano Pacifico", "Oceano Artico", "Baia di Hudson", "Golfo di San Lorenzo"],
+    "mountains": ["Montagne Rocciose (in parte)", "Monti Mackenzie", "Monti Sant'Elia (confine)", "Appalachi (in parte)"],
+    "rivers": ["San Lorenzo", "Mackenzie", "Yukon", "Fraser", "Nelson"],
+    "lakes": ["Grande Lago degli Schiavi", "Grande Lago dell'Orso", "Lago Winnipeg", "Lago Ontario (confine)"],
+    "islands": ["Isola di Baffin", "Isola di Vancouver", "Terranova", "Isola Victoria", "Isola di Ellesmere"],
+    "cities": ["Toronto", "Montréal", "Vancouver", "Calgary"],
+    "scripts": ["alfabeto latino"],
+    "colonial": { "ruler": "Regno Unito", "independence": 1867, "colonizer": false },
+    "history": [
+      { "y": 1759, "text": "Nella battaglia delle Pianure di Abramo, presso la città fortificata sul San Lorenzo, gli inglesi sconfiggono i francesi." },
+      { "y": 1867, "text": "Alcune colonie britanniche del Nord America si uniscono in una confederazione con una legge del parlamento di Londra." },
+      { "y": 1999, "text": "Nasce un nuovo territorio federale a maggioranza inuit, ricavato dalla divisione dei Territori del Nord-Ovest." }
+    ],
+    "culture": [
+      "Lo sciroppo d'acero è un prodotto simbolo, soprattutto nella provincia francofona.",
+      "L'hockey su ghiaccio è lo sport più sentito durante l'inverno.",
+      "Una foglia d'acero rossa campeggia al centro di una bandiera rossa e bianca.",
+      "La poutine, piatto di patatine con formaggio in grani e salsa gravy, nasce in Québec."
+    ],
+    "resources": ["petrolio (sabbie bituminose)", "potassa", "legname"],
+    "sectors": ["estrazione di idrocarburi e minerali", "industria automobilistica", "silvicoltura e servizi"],
+    "special": [
+      "Ha due lingue ufficiali a livello federale: inglese e francese.",
+      "È una monarchia costituzionale che riconosce come capo di Stato il sovrano britannico.",
+      "Condivide con il vicino meridionale il più lungo confine terrestre del mondo tra due Paesi."
+    ],
+    "confusedWith": ["USA"]
+  },
+  "MEX": {
+    "fame": 1,
+    "landscape": "plateau",
+    "waters": ["Oceano Pacifico", "Golfo del Messico", "Mar dei Caraibi", "Golfo di California"],
+    "mountains": ["Sierra Madre Occidentale", "Sierra Madre Orientale", "Asse Neovulcanico", "Popocatépetl", "Pico de Orizaba"],
+    "rivers": ["Rio Grande (Río Bravo, confine)", "Lerma", "Balsas", "Usumacinta (confine)"],
+    "lakes": ["Lago Chapala", "Lago di Pátzcuaro"],
+    "islands": ["Cozumel", "Isla Mujeres", "Isola Tiburón"],
+    "cities": ["Guadalajara", "Monterrey", "Puebla", "Tijuana"],
+    "scripts": ["alfabeto latino"],
+    "colonial": { "ruler": "Spagna", "independence": 1821, "colonizer": false },
+    "history": [
+      { "y": 1521, "text": "Hernán Cortés conquista Tenochtitlan, la capitale azteca costruita su un lago." },
+      { "y": 1810, "text": "Il parroco Miguel Hidalgo lancia il grido di Dolores, inizio della guerra d'indipendenza dalla Spagna." },
+      { "y": 1910, "text": "Scoppia una rivoluzione contro il lungo governo del generale Porfirio Díaz." }
+    ],
+    "culture": [
+      "Il Giorno dei Morti, tra il 1° e il 2 novembre, è Patrimonio immateriale UNESCO.",
+      "I mariachi, con violini e trombe, sono simbolo musicale riconosciuto dall'UNESCO.",
+      "Le piramidi di Teotihuacán e di Chichén Itzá sono tra i siti precolombiani più visitati.",
+      "Il mole, salsa di peperoncino e cacao, e i tacos sono piatti emblematici."
+    ],
+    "resources": ["petrolio", "argento", "automobili e componenti (export)"],
+    "sectors": ["industria manifatturiera per l'export", "automobilistico", "turismo"],
+    "special": [
+      "Sulla bandiera un'aquila appollaiata su un cactus divora un serpente.",
+      "Una lunga frontiera con il vicino settentrionale è segnata in buona parte da un fiume.",
+      "La penisola della Baja California è separata dal continente dal Golfo di California."
+    ],
+    "confusedWith": ["USA", "GTM"]
+  },
+  "CUB": {
+    "fame": 1,
+    "landscape": "plains",
+    "waters": ["Mar dei Caraibi", "Golfo del Messico", "Oceano Atlantico", "Stretto della Florida"],
+    "mountains": ["Sierra Maestra", "Pico Turquino", "Monti Escambray", "Cordigliera di Guaniguanico"],
+    "rivers": ["Cauto", "Zaza", "Sagua la Grande"],
+    "lakes": ["Laguna del Tesoro"],
+    "islands": ["Isola della Gioventù", "Cayo Coco", "Cayo Largo", "Cayo Santa María"],
+    "cities": ["Santiago di Cuba", "Camagüey", "Holguín", "Santa Clara"],
+    "scripts": ["alfabeto latino"],
+    "colonial": { "ruler": "Spagna", "independence": 1902, "colonizer": false },
+    "history": [
+      { "y": 1898, "text": "Dopo l'esplosione di una corazzata nel porto della capitale, scoppia la guerra tra Spagna e Stati Uniti." },
+      { "y": 1959, "text": "Guerriglieri guidati da Fidel Castro e Che Guevara rovesciano il dittatore Batista." },
+      { "y": 1962, "text": "Lo schieramento di missili sovietici sull'isola porta il mondo sull'orlo di una guerra nucleare." }
+    ],
+    "culture": [
+      "I sigari artigianali, fatti a mano con foglie di tabacco, sono un prodotto d'eccellenza.",
+      "Il son e la salsa sono nati qui; il Buena Vista Social Club ha reso celebre la musica tradizionale.",
+      "Per le strade circolano ancora molte automobili d'epoca degli anni Cinquanta.",
+      "Il baseball è lo sport più popolare, e il rum è la bevanda simbolo, base di mojito e daiquiri."
+    ],
+    "resources": ["nichel", "zucchero di canna", "tabacco"],
+    "sectors": ["turismo", "biotecnologie e farmaceutica", "servizi medici esportati"],
+    "special": [
+      "È la maggiore isola dei Caraibi per estensione.",
+      "Una base navale in affitto a Stati Uniti dal 1903 occupa una baia sul suo litorale sudorientale.",
+      "È uno dei pochi Stati rimasti con un sistema a partito unico di ispirazione comunista."
+    ],
+    "confusedWith": ["DOM", "HTI", "JAM"]
+  }
+}

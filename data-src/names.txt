@@ -1,0 +1,197 @@
+AFG|Afghanistan|Afghanistan|Afghanistan
+AGO|Angola|Angola|Angola
+ALB|Albania|Albania|Albania
+AND|Andorra|Andorra|Andorra
+ARE|Emirati Arabi Uniti|Emirati Arabi Uniti|United Arab Emirates
+ARG|Argentina|Argentina|Argentina
+ARM|Armenia|Armenia|Armenia
+ATG|Antigua e Barbuda|Antigua e Barbuda|Antigua and Barbuda
+AUS|Australia|Isole Ashmore e Cartier|Australia
+AUT|Austria|Austria|Austria
+AZE|Azerbaijan|Azerbaigian|Azerbaijan
+BDI|Burundi|Burundi|Burundi
+BEL|Belgio|Belgio|Belgium
+BEN|Benin|Benin|Benin
+BFA|Burkina Faso|Burkina Faso|Burkina Faso
+BGD|Bangladesh|Bangladesh|Bangladesh
+BGR|Bulgaria|Bulgaria|Bulgaria
+BHR|Bahrein|Bahrein|Bahrain
+BHS|Bahamas|Bahamas|Bahamas
+BIH|Bosnia ed Erzegovina|Bosnia ed Erzegovina|Bosnia and Herzegovina
+BLR|Bielorussia|Bielorussia|Belarus
+BLZ|Belize|Belize|Belize
+BOL|Bolivia|Bolivia|Bolivia
+BRA|Brasile|Brasile|Brazil
+BRB|Barbados|Barbados|Barbados
+BRN|Brunei|Brunei|Brunei
+BTN|Bhutan|Bhutan|Bhutan
+BWA|Botswana|Botswana|Botswana
+CAF|Repubblica Centrafricana|Repubblica Centrafricana|Central African Republic
+CAN|Canada|Canada|Canada
+CHE|Svizzera|Svizzera|Switzerland
+CHL|Cile|Cile|Chile
+CHN|Cina|Cina|China
+CIV|Costa d'Avorio|Costa d'Avorio|Ivory Coast
+CMR|Camerun|Camerun|Cameroon
+COD|Congo (Rep. Dem.)|Repubblica Democratica del Congo|DR Congo
+COG|Congo|Repubblica del Congo|Congo
+COL|Colombia|Colombia|Colombia
+COM|Comore|Comore|Comoros
+CPV|Capo Verde|Capo Verde|Cape Verde
+CRI|Costa Rica|Costa Rica|Costa Rica
+CUB|Cuba|Cuba|Cuba
+CYP|Cipro|Cipro|Cyprus
+CZE|Cechia|Repubblica Ceca|Czechia
+DEU|Germania|Germania|Germany
+DJI|Gibuti|Gibuti|Djibouti
+DMA|Dominica|Dominica|Dominica
+DNK|Danimarca|Danimarca|Denmark
+DOM|Repubblica Dominicana|Repubblica Dominicana|Dominican Republic
+DZA|Algeria|Algeria|Algeria
+ECU|Ecuador|Ecuador|Ecuador
+EGY|Egitto|Egitto|Egypt
+ERI|Eritrea|Eritrea|Eritrea
+ESP|Spagna|Spagna|Spain
+EST|Estonia|Estonia|Estonia
+ETH|Etiopia|Etiopia|Ethiopia
+FIN|Finlandia|Finlandia|Finland
+FJI|Figi|Figi|Fiji
+FRA|Francia|Francia|France
+FSM|Micronesia|Stati Federati di Micronesia|Micronesia
+GAB|Gabon|Gabon|Gabon
+GBR|Regno Unito|Regno Unito|United Kingdom
+GEO|Georgia|Georgia|Georgia
+GHA|Ghana|Ghana|Ghana
+GIN|Guinea|Guinea|Guinea
+GMB|Gambia|Gambia|Gambia
+GNB|Guinea-Bissau|Guinea-Bissau|Guinea-Bissau
+GNQ|Guinea Equatoriale|Guinea Equatoriale|Equatorial Guinea
+GRC|Grecia|Grecia|Greece
+GRD|Grenada|Grenada|Grenada
+GTM|Guatemala|Guatemala|Guatemala
+GUY|Guyana|Guyana|Guyana
+HND|Honduras|Honduras|Honduras
+HRV|Croazia|Croazia|Croatia
+HTI|Haiti|Haiti|Haiti
+HUN|Ungheria|Ungheria|Hungary
+IDN|Indonesia|Indonesia|Indonesia
+IND|India|India|India
+IRL|Irlanda|Irlanda|Ireland
+IRN|Iran|Iran|Iran
+IRQ|Iraq|Iraq|Iraq
+ISL|Islanda|Islanda|Iceland
+ISR|Israele|Israele|Israel
+ITA|Italia|Italia|Italy
+JAM|Giamaica|Giamaica|Jamaica
+JOR|Giordania|Giordania|Jordan
+JPN|Giappone|Giappone|Japan
+KAZ|Kazakistan|Kazakistan|Kazakhstan
+KEN|Kenya|Kenya|Kenya
+KGZ|Kirghizistan|Kirghizistan|Kyrgyzstan
+KHM|Cambogia|Cambogia|Cambodia
+KIR|Kiribati|Kiribati|Kiribati
+KNA|Saint Kitts e Nevis|Saint Kitts e Nevis|Saint Kitts and Nevis
+KOR|Corea del Sud|Corea del Sud|South Korea
+UNK|Kosovo|Kosovo|Kosovo
+KWT|Kuwait|Kuwait|Kuwait
+LAO|Laos|Laos|Laos
+LBN|Libano|Libano|Lebanon
+LBR|Liberia|Liberia|Liberia
+LBY|Libia|Libia|Libya
+LCA|Santa Lucia|Saint Lucia|Saint Lucia
+LIE|Liechtenstein|Liechtenstein|Liechtenstein
+LKA|Sri Lanka|Sri Lanka|Sri Lanka
+LSO|Lesotho|Lesotho|Lesotho
+LTU|Lituania|Lituania|Lithuania
+LUX|Lussemburgo|Lussemburgo|Luxembourg
+LVA|Lettonia|Lettonia|Latvia
+MAR|Marocco|Marocco|Morocco
+MCO|Principato di Monaco|Principato di Monaco|Monaco
+MDA|Moldavia|Moldavia|Moldova
+MDG|Madagascar|Madagascar|Madagascar
+MDV|Maldive|Maldive|Maldives
+MEX|Messico|Messico|Mexico
+MHL|Isole Marshall|Isole Marshall|Marshall Islands
+MKD|Macedonia del Nord|Macedonia del Nord|North Macedonia
+MLI|Mali|Mali|Mali
+MLT|Malta|Malta|Malta
+MMR|Birmania|Birmania|Myanmar
+MNE|Montenegro|Montenegro|Montenegro
+MNG|Mongolia|Mongolia|Mongolia
+MOZ|Mozambico|Mozambico|Mozambique
+MRT|Mauritania|Mauritania|Mauritania
+MUS|Mauritius|Mauritius|Mauritius
+MWI|Malawi|Malawi|Malawi
+MYS|Malesia|Malaysia|Malaysia
+NAM|Namibia|Namibia|Namibia
+NER|Niger|Niger|Niger
+NGA|Nigeria|Nigeria|Nigeria
+NIC|Nicaragua|Nicaragua|Nicaragua
+NLD|Paesi Bassi|Paesi Bassi|Netherlands
+NOR|Norvegia|Norvegia|Norway
+NPL|Nepal|Nepal|Nepal
+NRU|Nauru|Nauru|Nauru
+NZL|Nuova Zelanda|Nuova Zelanda|New Zealand
+OMN|oman|Oman|Oman
+PAK|Pakistan|Pakistan|Pakistan
+PAN|Panama|Panama|Panama
+PER|Perù|Perù|Peru
+PHL|Filippine|Filippine|Philippines
+PLW|Palau|Palau|Palau
+PNG|Papua Nuova Guinea|Papua Nuova Guinea|Papua New Guinea
+POL|Polonia|Polonia|Poland
+PRK|Corea del Nord|Corea del Nord|North Korea
+PRT|Portogallo|Portogallo|Portugal
+PRY|Paraguay|Paraguay|Paraguay
+PSE|Palestina|Palestina|Palestine
+QAT|Qatar|Qatar|Qatar
+ROU|Romania|Romania|Romania
+RUS|Russia|Russia|Russia
+RWA|Ruanda|Ruanda|Rwanda
+SAU|Arabia Saudita|Arabia Saudita|Saudi Arabia
+SDN|Sudan|Sudan|Sudan
+SEN|Senegal|Senegal|Senegal
+SGP|Singapore|Singapore|Singapore
+SLB|Isole Salomone|Isole Salomone|Solomon Islands
+SLE|Sierra Leone|Sierra Leone|Sierra Leone
+SLV|El Salvador|El Salvador|El Salvador
+SMR|San Marino|San Marino|San Marino
+SOM|Somalia|Somalia|Somalia
+SRB|Serbia|Serbia|Serbia
+SSD|Sudan del sud|Sudan del Sud|South Sudan
+STP|São Tomé e Príncipe|São Tomé e Príncipe|São Tomé and Príncipe
+SUR|Suriname|Suriname|Suriname
+SVK|Slovacchia|Slovacchia|Slovakia
+SVN|Slovenia|Slovenia|Slovenia
+SWE|Svezia|Svezia|Sweden
+SWZ|ESwatini|eSwatini|Eswatini
+SYC|Seychelles|Seychelles|Seychelles
+SYR|Siria|Siria|Syria
+TCD|Ciad|Ciad|Chad
+TGO|Togo|Togo|Togo
+THA|Tailandia|Thailandia|Thailand
+TJK|Tagikistan|Tagikistan|Tajikistan
+TKM|Turkmenistan|Turkmenistan|Turkmenistan
+TLS|Timor Est|Timor Est|Timor-Leste
+TON|Tonga|Tonga|Tonga
+TTO|Trinidad e Tobago|Trinidad e Tobago|Trinidad and Tobago
+TUN|Tunisia|Tunisia|Tunisia
+TUR|Turchia|Turchia|Türkiye
+TUV|Tuvalu|Tuvalu|Tuvalu
+TWN|Taiwan|Taiwan|Taiwan
+TZA|Tanzania|Tanzania|Tanzania
+UGA|Uganda|Uganda|Uganda
+UKR|Ucraina|Ucraina|Ukraine
+URY|Uruguay|Uruguay|Uruguay
+USA|Stati Uniti d'America|Stati Uniti d'America|United States
+UZB|Uzbekistan|Uzbekistan|Uzbekistan
+VAT|Città del Vaticano|Città del Vaticano|Vatican City
+VCT|Saint Vincent e Grenadine|Saint Vincent e Grenadine|Saint Vincent and the Grenadines
+VEN|Venezuela|Venezuela|Venezuela
+VNM|Vietnam|Vietnam|Vietnam
+VUT|Vanuatu|Vanuatu|Vanuatu
+WSM|Samoa|Samoa|Samoa
+YEM|Yemen|Yemen|Yemen
+ZAF|Sud Africa|Sudafrica|South Africa
+ZMB|Zambia|Zambia|Zambia
+ZWE|Zimbabwe|Zimbabwe|Zimbabwe

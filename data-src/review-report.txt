@@ -1,0 +1,14 @@
+capital != largest city: ARE(Abu Dhabi/Dubai) AUS(Canberra/Sydney) BDI(Gitega/Bujumbura) BEN(Porto-Novo/Cotonou) BLZ(Belmopan/Belize City) BRA(Brasília/São Paulo) CAN(Ottawa/Toronto) CHE(Bern/Geneva) CHN(Beijing/Shanghai) CIV(Yamoussoukro/Abidjan) CMR(Yaoundé/Douala) GMB(Banjul/Brikama) IND(New Delhi/Mumbai) KAZ(Astana/Almaty) LKA(Colombo/Colombo) MAR(Rabat/Casablanca) MMR(Naypyidaw/Yangon) NGA(Abuja/Lagos) NZL(Wellington/Auckland) PAK(Islamabad/Karachi) PLW(Ngerulmud/Koror) TUR(Ankara/Istanbul) TZA(Dodoma/Dar es Salaam) USA(Washington D.C./New York) VNM(Hanoi/Ho Chi Minh City)
+capitalIsLargest unknown: BOL ECU FSM GNQ ISR KIR MHL MUS NRU PHL PSE SDN SSD SWZ SYR TWN UNK VAT ZAF
+doubly landlocked: LIE UZB
+landlocked: AFG AND ARM AUT AZE BDI BFA BLR BOL BTN BWA CAF CHE CZE ETH HUN KAZ KGZ LAO LIE LSO LUX MDA MKD MLI MNG MWI NER NPL PRY RWA SMR SRB SSD SVK SWZ TCD TJK TKM UGA UNK UZB VAT ZMB ZWE
+equator: BRA COD COG COL ECU GAB IDN KEN SOM STP UGA
+prime meridian: BFA DZA ESP FRA GBR GHA MLI TGO
+cancer: ARE BGD BHS CHN DZA EGY IND LBY MEX MLI MMR MRT NER OMN SAU TCD TWN
+capricorn: ARG AUS BRA BWA CHL MDG MOZ NAM PRY ZAF
+insular (no land border): ATG AUS BHR BHS BRB COM CPV CUB CYP DMA FJI FSM GRD ISL JAM JPN KIR KNA LCA LKA MDG MDV MHL MLT MUS NRU NZL PHL PLW SGP SLB STP SYC TON TTO TUV TWN VCT VUT WSM
+no capital coords: NRU PSE SSD
+no pop: 
+continents: Europe=46 Asia=48 Africa=54 North America=23 South America=12 Oceania=14
+unknown continent: 
+most neighbours: CHN=14 RUS=14 BRA=10 FRA=10 COD=9 DEU=9 AUT=8 SRB=8

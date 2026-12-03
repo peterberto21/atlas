@@ -1,0 +1,736 @@
+{
+  "AFG": {
+    "fame": 3,
+    "landscape": "plateau",
+    "waters": [],
+    "mountains": ["Hindu Kush", "Pamir (in parte)", "Safed Koh"],
+    "rivers": ["Amu Darya (confine)", "Helmand", "Hari Rud"],
+    "lakes": ["Laghi di Band-e Amir"],
+    "islands": [],
+    "cities": ["Kandahar", "Herat", "Mazar-i Sharif", "Jalalabad"],
+    "scripts": ["alfabeto arabo"],
+    "colonial": { "ruler": "Regno Unito", "independence": 1919, "colonizer": false },
+    "history": [
+      { "y": 1979, "text": "Truppe sovietiche entrano nel Paese per sostenere un governo alleato, dando inizio a un conflitto di quasi dieci anni." },
+      { "y": 2001, "text": "Dopo gli attentati dell'11 settembre una coalizione guidata dagli Stati Uniti rovescia il regime dei talebani." },
+      { "y": 1747, "text": "Ahmad Shah Durrani fonda un impero che è considerato l'origine dello Stato moderno." }
+    ],
+    "culture": [
+      "Lo sport nazionale è il buzkashi, in cui cavalieri si contendono la carcassa di una capra.",
+      "Nel 2001 furono distrutte le due enormi statue di Buddha scolpite nella roccia della valle di Bamiyan.",
+      "Il minareto di Jam, del XII secolo, è un sito UNESCO isolato in una gola montuosa.",
+      "Dalle sue miniere proviene il lapislazzuli usato fin dall'antichità."
+    ],
+    "resources": ["lapislazzuli", "rame", "marmo"],
+    "sectors": ["agricoltura e allevamento", "tappeti artigianali", "frutta secca"],
+    "special": [
+      "Un lungo e stretto corridoio montuoso, il Wakhan, si spinge fino al confine con la Cina.",
+      "Non ha sbocco sul mare e gran parte del territorio è occupata dalle montagne."
+    ],
+    "confusedWith": ["PAK", "IRN", "TJK", "UZB"]
+  },
+  "ARE": {
+    "fame": 2,
+    "landscape": "desert",
+    "waters": ["Golfo Persico", "Golfo di Oman"],
+    "mountains": ["Monti Hajar (in parte)"],
+    "rivers": [],
+    "lakes": [],
+    "islands": ["Sir Bani Yas", "Isola di Yas", "Palm Jumeirah (artificiale)"],
+    "cities": ["Dubai", "Sharjah", "Al Ain", "Ajman"],
+    "scripts": ["alfabeto arabo"],
+    "colonial": { "ruler": "Regno Unito", "independence": 1971, "colonizer": false },
+    "history": [
+      { "y": 1892, "text": "Gli sceiccati della Costa della Tregua firmano con la Gran Bretagna un accordo di protezione esclusiva." },
+      { "y": 1971, "text": "Dopo il ritiro britannico dal Golfo sei sceiccati si uniscono in federazione; il settimo li raggiunge nel 1972." }
+    ],
+    "culture": [
+      "La falconeria è una tradizione antica riconosciuta come patrimonio culturale immateriale dall'UNESCO.",
+      "Ospita un grattacielo di 828 metri, inaugurato nel 2010.",
+      "Sulla costa sono state costruite isole artificiali a forma di palma.",
+      "Le corse di cammelli sono uno spettacolo sportivo molto popolare."
+    ],
+    "resources": ["petrolio", "gas naturale"],
+    "sectors": ["idrocarburi", "turismo e commercio", "finanza e logistica"],
+    "special": [
+      "È una federazione di sette monarchie ereditarie.",
+      "Un'exclave di un Paese vicino, il Musandam, è separata dal resto del suo territorio proprio da questa federazione."
+    ],
+    "confusedWith": ["QAT", "OMN", "KWT", "BHR"]
+  },
+  "ARM": {
+    "fame": 4,
+    "landscape": "plateau",
+    "waters": [],
+    "mountains": ["Monte Aragats", "Caucaso Minore", "Monti dello Zangezur"],
+    "rivers": ["Aras (confine)", "Debed", "Hrazdan"],
+    "lakes": ["Lago Sevan"],
+    "islands": [],
+    "cities": ["Gyumri", "Vanadzor", "Vagharshapat"],
+    "scripts": ["alfabeto armeno"],
+    "colonial": { "ruler": "Unione Sovietica", "independence": 1991, "colonizer": false },
+    "history": [
+      { "y": 301, "text": "Il re Tiridate III proclama il cristianesimo religione di Stato, tra i primi regni al mondo a farlo." },
+      { "y": 1915, "text": "Inizia la deportazione e lo sterminio di centinaia di migliaia di persone da parte dell'Impero ottomano." },
+      { "y": 1988, "text": "Un terremoto a Spitak causa decine di migliaia di morti nel nord del Paese, ancora sovietico." }
+    ],
+    "culture": [
+      "Il suo alfabeto, ideato dal monaco Mesrop Mashtots all'inizio del V secolo, è ancora in uso.",
+      "Le khachkar, croci scolpite nella pietra, sono patrimonio immateriale UNESCO.",
+      "Il duduk è uno strumento a fiato ricavato dal legno di albicocco.",
+      "Il lavash è un pane sottile cotto nel tonir, riconosciuto dall'UNESCO."
+    ],
+    "resources": ["rame", "molibdeno", "brandy"],
+    "sectors": ["industria mineraria", "agroalimentare e brandy", "informatica"],
+    "special": [
+      "Non ha sbocco sul mare e due dei suoi quattro confini terrestri sono chiusi.",
+      "Un'exclave del vicino orientale, il Nakhchivan, lo separa dall'Iran in una piccola parte del territorio."
+    ],
+    "confusedWith": ["GEO", "AZE", "TUR"]
+  },
+  "AZE": {
+    "fame": 4,
+    "landscape": "plains",
+    "waters": ["Mar Caspio"],
+    "mountains": ["Grande Caucaso", "Caucaso Minore", "Bazardüzü (confine)"],
+    "rivers": ["Kura", "Aras (confine)"],
+    "lakes": ["Lago Göygöl", "Bacino di Mingecevir"],
+    "islands": ["Isola di Pirallahi"],
+    "cities": ["Ganja", "Sumqayit", "Mingecevir", "Shaki"],
+    "scripts": ["alfabeto latino"],
+    "colonial": { "ruler": "Unione Sovietica", "independence": 1991, "colonizer": false },
+    "history": [
+      { "y": 1846, "text": "Sulla costa del Caspio viene trivellato uno dei primi pozzi petroliferi industriali al mondo." },
+      { "y": 1918, "text": "Nasce la prima repubblica democratica in un Paese a maggioranza musulmana." },
+      { "y": 1991, "text": "Con la dissoluzione dell'URSS ritorna indipendente dopo settant'anni di dominio sovietico." }
+    ],
+    "culture": [
+      "Il mugham è una forma musicale tradizionale riconosciuta dall'UNESCO.",
+      "Sulle sue colline arde da secoli una fiamma naturale alimentata dal gas, detta Yanar Dag.",
+      "Il sito di Gobustan conserva migliaia di antichi petroglifi.",
+      "Il tè nero servito in bicchierini a forma di pera (armudu) è un simbolo di ospitalità."
+    ],
+    "resources": ["petrolio", "gas naturale"],
+    "sectors": ["idrocarburi", "petrolchimica", "agricoltura"],
+    "special": [
+      "Una sua exclave, il Nakhchivan, è separata dal territorio principale da una striscia di un altro Stato.",
+      "È uno Stato che si affaccia su un mare interno senza sbocco sugli oceani."
+    ],
+    "confusedWith": ["ARM", "GEO", "IRN"]
+  },
+  "BGD": {
+    "fame": 3,
+    "landscape": "wetland",
+    "waters": ["Golfo del Bengala"],
+    "mountains": ["Colline di Chittagong"],
+    "rivers": ["Gange (Padma)", "Brahmaputra (Jamuna)", "Meghna"],
+    "lakes": ["Lago Kaptai"],
+    "islands": ["Bhola", "Sandwip", "Saint Martin", "Moheshkhali"],
+    "cities": ["Chittagong", "Khulna", "Sylhet", "Rajshahi"],
+    "scripts": ["alfabeto bengalese"],
+    "colonial": { "ruler": "Pakistan", "independence": 1971, "colonizer": false },
+    "history": [
+      { "y": 1947, "text": "La spartizione dell'India britannica assegna la sua parte orientale al nuovo Stato del Pakistan." },
+      { "y": 1952, "text": "Il 21 febbraio studenti manifestano per il riconoscimento della propria lingua; la data è oggi Giornata della lingua madre." },
+      { "y": 1971, "text": "Una guerra di liberazione contro il governo di Islamabad si conclude il 16 dicembre con la nascita di un nuovo Stato." }
+    ],
+    "culture": [
+      "Le Sundarbans sono la più grande foresta di mangrovie del mondo, regno della tigre del Bengala.",
+      "Il ciclo-risciò dai colori vivaci è un simbolo del traffico cittadino.",
+      "Il pesce hilsa è il piatto nazionale e un elemento centrale della cucina.",
+      "La mussola jamdani, tessuta a mano, è patrimonio immateriale UNESCO."
+    ],
+    "resources": ["abbigliamento confezionato", "juta", "gas naturale"],
+    "sectors": ["tessile e abbigliamento", "agricoltura (riso)", "rimesse dei lavoratori all'estero"],
+    "special": [
+      "È quasi completamente circondato da un solo grande vicino, con un piccolo confine con un terzo Stato.",
+      "Gran parte del territorio è un delta alluvionale che sta a pochi metri sul livello del mare."
+    ],
+    "confusedWith": ["IND", "MMR", "NPL"]
+  },
+  "BHR": {
+    "fame": 5,
+    "landscape": "desert",
+    "waters": ["Golfo Persico"],
+    "mountains": ["Jabal ad-Dukhan"],
+    "rivers": [],
+    "lakes": [],
+    "islands": ["Muharraq", "Sitra", "Isole Hawar"],
+    "cities": ["Riffa", "Muharraq", "Hamad Town", "Isa Town"],
+    "scripts": ["alfabeto arabo"],
+    "colonial": { "ruler": "Regno Unito", "independence": 1971, "colonizer": false },
+    "history": [
+      { "y": 1783, "text": "La famiglia Al Khalifa strappa l'arcipelago al controllo persiano e vi stabilisce la propria dinastia." },
+      { "y": 1932, "text": "Viene scoperto il primo giacimento petrolifero della sponda araba del Golfo Persico." },
+      { "y": 1971, "text": "Termina il protettorato britannico e l'arcipelago diventa indipendente." }
+    ],
+    "culture": [
+      "Il percorso delle perle, legato all'antica pesca di perle naturali, è sito UNESCO.",
+      "Dal 2004 ospita un Gran Premio di Formula 1 nel deserto di Sakhir.",
+      "Sull'isola sorgono antichi tumuli funerari della civiltà di Dilmun.",
+      "Un forte portoghese del XVI secolo sorge su un sito archeologico UNESCO."
+    ],
+    "resources": ["petrolio", "gas naturale", "alluminio"],
+    "sectors": ["finanza", "raffinazione del petrolio", "produzione di alluminio"],
+    "special": [
+      "È un arcipelago di oltre trenta isole, la maggiore delle quali concentra quasi tutta la popolazione.",
+      "Una strada rialzata sul mare lunga circa 25 km, aperta nel 1986, lo collega all'Arabia Saudita."
+    ],
+    "confusedWith": ["QAT", "KWT", "ARE", "SAU"]
+  },
+  "BRN": {
+    "fame": 5,
+    "landscape": "rainforest",
+    "waters": ["Mar Cinese Meridionale"],
+    "mountains": ["Bukit Pagon"],
+    "rivers": ["Belait", "Tutong", "Temburong"],
+    "lakes": [],
+    "islands": [],
+    "cities": ["Kuala Belait", "Seria", "Tutong", "Bangar"],
+    "scripts": ["alfabeto latino"],
+    "colonial": { "ruler": "Regno Unito", "independence": 1984, "colonizer": false },
+    "history": [
+      { "y": 1888, "text": "Il sultanato diventa protettorato britannico, mantenendo però la propria monarchia." },
+      { "y": 1929, "text": "Viene scoperto a Seria il giacimento petrolifero che ne farà la fortuna economica." },
+      { "y": 1984, "text": "Il primo gennaio il sultanato ottiene la piena indipendenza dal Regno Unito." }
+    ],
+    "culture": [
+      "Kampong Ayer è un grande villaggio di case su palafitte costruito sull'acqua di un fiume.",
+      "L'ambuyat è un piatto appiccicoso ricavato dall'amido della palma da sago.",
+      "Il palazzo del sultano è tra le più grandi residenze reali del mondo.",
+      "La foresta pluviale copre gran parte del territorio ed è ricca di biodiversità del Borneo."
+    ],
+    "resources": ["petrolio", "gas naturale"],
+    "sectors": ["idrocarburi", "raffinazione e petrolchimica", "servizi pubblici"],
+    "special": [
+      "Il territorio è diviso in due parti separate da un lembo di un altro Stato.",
+      "È una monarchia assoluta in cui il sultano è anche capo del governo.",
+      "Si trova su un'isola condivisa con altri due Paesi."
+    ],
+    "confusedWith": ["MYS", "SGP", "IDN"]
+  },
+  "BTN": {
+    "fame": 4,
+    "landscape": "alpine",
+    "waters": [],
+    "mountains": ["Himalaya", "Gangkhar Puensum", "Jomolhari"],
+    "rivers": ["Wang Chhu", "Mo Chhu", "Puna Tsang Chhu"],
+    "lakes": [],
+    "islands": [],
+    "cities": ["Phuntsholing", "Paro", "Punakha", "Gelephu"],
+    "scripts": ["alfabeto tibetano"],
+    "colonial": { "ruler": null, "independence": null, "colonizer": false },
+    "history": [
+      { "y": 1907, "text": "Ugyen Wangchuck è scelto come primo sovrano ereditario del regno himalayano." },
+      { "y": 1999, "text": "Vengono introdotte per la prima volta la televisione e Internet." },
+      { "y": 2008, "text": "Entra in vigore la prima costituzione e il Paese diventa una monarchia costituzionale con elezioni." }
+    ],
+    "culture": [
+      "Invece del PIL, il governo misura la Felicità Interna Lorda.",
+      "Il monastero di Taktsang, il Nido della Tigre, è aggrappato a una parete rocciosa sopra la valle di Paro.",
+      "Il tiro con l'arco è lo sport nazionale.",
+      "L'ema datshi, un piatto di peperoncini e formaggio, è considerato il piatto nazionale."
+    ],
+    "resources": ["energia idroelettrica", "dolomite"],
+    "sectors": ["idroelettrico", "turismo a numero controllato", "agricoltura"],
+    "special": [
+      "La capitale non ha semafori.",
+      "Sulla bandiera campeggia un drago.",
+      "È un piccolo regno himalayano senza sbocco sul mare, stretto tra due giganti."
+    ],
+    "confusedWith": ["NPL", "IND"]
+  },
+  "CHN": {
+    "fame": 1,
+    "landscape": "plateau",
+    "waters": ["Mar Giallo", "Mar Cinese Orientale", "Mar Cinese Meridionale", "Mar di Bohai"],
+    "mountains": ["Himalaya", "Tian Shan (in parte)", "Kunlun", "Monti Qinling", "Altai (in parte)"],
+    "rivers": ["Fiume Azzurro (Yangtze)", "Fiume Giallo", "Fiume delle Perle", "Amur (confine)"],
+    "lakes": ["Lago Poyang", "Lago Dongting", "Lago Qinghai", "Lago Tai"],
+    "islands": ["Hainan", "Chongming", "Isole Zhoushan"],
+    "cities": ["Shanghai", "Canton", "Shenzhen", "Chongqing"],
+    "scripts": ["caratteri cinesi"],
+    "colonial": { "ruler": null, "independence": null, "colonizer": false },
+    "history": [
+      { "y": 1644, "text": "La caduta della dinastia Ming apre la strada al dominio della dinastia mancese dei Qing." },
+      { "y": 1912, "text": "L'ultimo imperatore, ancora bambino, abdica e termina oltre duemila anni di sistema imperiale." },
+      { "y": 1949, "text": "Mao Zedong proclama la Repubblica Popolare dopo la vittoria dei comunisti nella guerra civile." }
+    ],
+    "culture": [
+      "Il panda gigante, simbolo del WWF, vive nelle foreste di bambù delle sue montagne.",
+      "L'Esercito di terracotta di Xi'an custodisce migliaia di statue che accompagnano il primo imperatore.",
+      "Carta, bussola, polvere da sparo e stampa sono le Quattro grandi invenzioni dell'antichità.",
+      "Il Capodanno lunare è la festa più importante, con draghi, lanterne e buste rosse."
+    ],
+    "resources": ["terre rare", "carbone", "riso"],
+    "sectors": ["manifattura", "elettronica", "edilizia e infrastrutture"],
+    "special": [
+      "Confina con quattordici Stati, più di qualsiasi altro Paese al mondo insieme a uno.",
+      "Usa un unico fuso orario ufficiale pur estendendosi per circa cinque fusi.",
+      "Due regioni amministrative speciali ex coloniali, una portoghese e una britannica, godono di ampia autonomia."
+    ],
+    "confusedWith": ["JPN", "KOR", "MNG", "VNM"]
+  },
+  "GEO": {
+    "fame": 3,
+    "landscape": "alpine",
+    "waters": ["Mar Nero"],
+    "mountains": ["Grande Caucaso", "Caucaso Minore", "Monte Kazbek (confine)", "Monte Shkhara (confine)"],
+    "rivers": ["Kura", "Rioni", "Inguri", "Alazani"],
+    "lakes": ["Lago Paravani", "Lago Ritsa"],
+    "islands": [],
+    "cities": ["Batumi", "Kutaisi", "Rustavi", "Gori"],
+    "scripts": ["alfabeto georgiano"],
+    "colonial": { "ruler": "Unione Sovietica", "independence": 1991, "colonizer": false },
+    "history": [
+      { "y": 1801, "text": "Il regno cristiano del Caucaso viene annesso all'Impero russo." },
+      { "y": 1991, "text": "Dichiara l'indipendenza dall'URSS il 9 aprile, prima del collasso definitivo dell'Unione." },
+      { "y": 2003, "text": "Una rivoluzione senza violenza, detta delle Rose, porta alle dimissioni del presidente." }
+    ],
+    "culture": [
+      "Il vino fermentato in anfore di terracotta interrate, dette qvevri, è patrimonio UNESCO.",
+      "Il khachapuri è un pane a forma di barca ripieno di formaggio, uovo e burro.",
+      "I canti polifonici tradizionali sono riconosciuti dall'UNESCO.",
+      "La Colchide del mito del vello d'oro e di Medea corrisponde alla sua costa occidentale."
+    ],
+    "resources": ["manganese", "vino", "acque minerali"],
+    "sectors": ["turismo", "agricoltura (vino, agrumi, nocciole)", "transito di energia"],
+    "special": [
+      "Due regioni separatiste, appoggiate da un grande vicino settentrionale, sfuggono al controllo del governo centrale.",
+      "Si trova tra Mar Nero e Caucaso, al confine tra Europa e Asia."
+    ],
+    "confusedWith": ["ARM", "AZE", "RUS", "TUR"]
+  },
+  "IDN": {
+    "fame": 2,
+    "landscape": "archipelago",
+    "waters": ["Oceano Indiano", "Oceano Pacifico", "Mar di Giava", "Mar di Banda", "Stretto di Malacca"],
+    "mountains": ["Puncak Jaya", "Monte Rinjani", "Monte Bromo", "Monte Kerinci", "Monte Merapi"],
+    "rivers": ["Kapuas", "Mahakam", "Mamberamo", "Barito"],
+    "lakes": ["Lago Toba", "Lago Poso", "Lago Sentani", "Lago Singkarak"],
+    "islands": ["Sumatra", "Giava", "Sulawesi", "Bali", "Borneo (in parte)", "Nuova Guinea (in parte)"],
+    "cities": ["Surabaya", "Bandung", "Medan", "Makassar"],
+    "scripts": ["alfabeto latino"],
+    "colonial": { "ruler": "Paesi Bassi", "independence": 1945, "colonizer": false },
+    "history": [
+      { "y": 1883, "text": "Un'esplosione vulcanica nello stretto della Sonda causa un tsunami e si sente a migliaia di chilometri." },
+      { "y": 1945, "text": "Due giorni dopo la resa del Giappone, il 17 agosto, viene proclamata l'indipendenza dai Paesi Bassi." },
+      { "y": 2004, "text": "Uno tsunami nell'Oceano Indiano devasta la provincia di Aceh, a nord di Sumatra." }
+    ],
+    "culture": [
+      "Il batik, tessuto decorato con la cera, è patrimonio UNESCO.",
+      "I gamelan sono orchestre di percussioni di metallo tipiche di Giava e Bali.",
+      "Il rendang, carne brasata nel latte di cocco, è uno dei piatti più celebri.",
+      "Il varano di Komodo è il più grande lucertolone vivente e vive su alcune sue isole."
+    ],
+    "resources": ["olio di palma", "carbone", "nichel", "stagno"],
+    "sectors": ["industria mineraria", "agricoltura da piantagione", "manifattura"],
+    "special": [
+      "Il suo territorio comprende circa 17.000 isole ed è attraversato dall'equatore.",
+      "È il Paese a maggioranza musulmana più popoloso del mondo.",
+      "Una linea ideale, la linea di Wallace, separa la fauna asiatica da quella australiana tra le sue isole."
+    ],
+    "confusedWith": ["MYS", "PHL", "PNG", "TLS"]
+  },
+  "IND": {
+    "fame": 1,
+    "landscape": "plains",
+    "waters": ["Oceano Indiano", "Mar Arabico", "Golfo del Bengala", "Stretto di Palk"],
+    "mountains": ["Himalaya", "Ghati Occidentali", "Ghati Orientali", "Monti Aravalli", "Monti Vindhya", "Kanchenjunga (confine)"],
+    "rivers": ["Gange", "Brahmaputra", "Yamuna", "Godavari", "Narmada"],
+    "lakes": ["Lago Chilika", "Lago Dal", "Lago Vembanad"],
+    "islands": ["Isole Andamane e Nicobare", "Lakshadweep", "Salsette"],
+    "cities": ["Mumbai", "Calcutta", "Bangalore", "Chennai"],
+    "scripts": ["devanagari", "tamil", "alfabeto bengalese"],
+    "colonial": { "ruler": "Regno Unito", "independence": 1947, "colonizer": false },
+    "history": [
+      { "y": 1857, "text": "Una rivolta di soldati nativi contro la Compagnia commerciale britannica scuote la valle del Gange." },
+      { "y": 1930, "text": "Gandhi guida una marcia di 24 giorni fino al mare per protestare contro la tassa britannica sul sale." },
+      { "y": 1947, "text": "Il 15 agosto la colonia britannica diventa libera e viene divisa in due Stati." }
+    ],
+    "culture": [
+      "Il Taj Mahal è un mausoleo di marmo bianco fatto costruire da un imperatore moghul per la moglie.",
+      "Holi è la festa dei colori in cui ci si lancia polveri colorate.",
+      "L'industria cinematografica di Mumbai è nota con un nome che unisce Bombay e Hollywood.",
+      "Lo yoga e gli scacchi (chaturanga) hanno qui le loro origini antiche."
+    ],
+    "resources": ["carbone", "minerale di ferro", "tè", "spezie"],
+    "sectors": ["servizi informatici", "agricoltura", "industria farmaceutica"],
+    "special": [
+      "Uno stretto corridoio a nord del Bangladesh collega il nord-est al resto del territorio.",
+      "Utilizza un unico fuso orario ufficiale con uno scarto di mezz'ora rispetto ai fusi interi.",
+      "Circonda quasi completamente un vicino orientale."
+    ],
+    "confusedWith": ["PAK", "BGD", "NPL", "LKA"]
+  },
+  "IRN": {
+    "fame": 2,
+    "landscape": "plateau",
+    "waters": ["Mar Caspio", "Golfo Persico", "Golfo di Oman", "Stretto di Hormuz"],
+    "mountains": ["Monti Zagros", "Monti Elburz", "Monte Damavand", "Monti Zard-Kuh"],
+    "rivers": ["Karun", "Aras (confine)", "Sefid Rud", "Zayandeh Rud"],
+    "lakes": ["Lago d'Urmia", "Lago Namak", "Lago Hamun (in parte)"],
+    "islands": ["Kish", "Qeshm", "Hormuz"],
+    "cities": ["Mashhad", "Isfahan", "Shiraz", "Tabriz"],
+    "scripts": ["alfabeto arabo"],
+    "colonial": { "ruler": null, "independence": null, "colonizer": false },
+    "history": [
+      { "y": 1501, "text": "Ismail I fonda la dinastia safavide e impone lo sciismo duodecimano come religione di Stato." },
+      { "y": 1953, "text": "Un colpo di Stato sostenuto da servizi segreti stranieri rovescia il primo ministro Mossadeq." },
+      { "y": 1979, "text": "Una rivoluzione rovescia lo scià e proclama una repubblica islamica guidata da Khomeini." }
+    ],
+    "culture": [
+      "Le rovine di Persepoli sono ciò che resta della capitale cerimoniale dell'impero achemenide.",
+      "Il Nowruz, il capodanno che cade all'equinozio di primavera, è la festa principale.",
+      "I poeti medievali Hafez e Saadi, sepolti a Shiraz, sono maestri della poesia lirica in lingua farsi.",
+      "I tappeti annodati a mano sono tra i prodotti artigianali più celebri al mondo."
+    ],
+    "resources": ["petrolio", "gas naturale", "zafferano", "pistacchi"],
+    "sectors": ["idrocarburi", "petrolchimica", "industria automobilistica"],
+    "special": [
+      "È una repubblica in cui una guida suprema religiosa ha autorità superiore al presidente.",
+      "Controlla la sponda settentrionale dello Stretto di Hormuz, passaggio strategico per il petrolio.",
+      "Si affaccia sia su un mare chiuso a nord sia sul Golfo a sud."
+    ],
+    "confusedWith": ["IRQ", "AFG", "PAK", "TUR"]
+  },
+  "IRQ": {
+    "fame": 2,
+    "landscape": "desert",
+    "waters": ["Golfo Persico"],
+    "mountains": ["Monti Zagros (in parte)", "Monti Sinjar"],
+    "rivers": ["Tigri", "Eufrate", "Grande Zab", "Shatt al-Arab"],
+    "lakes": ["Lago Habbaniyah", "Lago Tharthar"],
+    "islands": [],
+    "cities": ["Mosul", "Bassora", "Erbil", "Najaf"],
+    "scripts": ["alfabeto arabo"],
+    "colonial": { "ruler": "Regno Unito", "independence": 1932, "colonizer": false },
+    "history": [
+      { "y": 1258, "text": "La capitale abbaside viene saccheggiata dai Mongoli di Hulagu, segnando la fine del califfato." },
+      { "y": 1932, "text": "Finisce il mandato britannico e il regno entra nella Società delle Nazioni." },
+      { "y": 2003, "text": "Una coalizione guidata dagli Stati Uniti invade il Paese e rovescia Saddam Hussein." }
+    ],
+    "culture": [
+      "Nella regione tra due fiumi nacque la scrittura cuneiforme, in uso dai Sumeri.",
+      "Gli antichi Babilonesi avrebbero costruito qui i leggendari giardini pensili.",
+      "La ziggurat di Ur è uno dei monumenti più antichi di tutta la Mezzaluna fertile.",
+      "Le paludi del sud, abitate dagli Arabi delle paludi, sono patrimonio UNESCO."
+    ],
+    "resources": ["petrolio", "gas naturale", "datteri"],
+    "sectors": ["idrocarburi", "agricoltura", "edilizia"],
+    "special": [
+      "Ha solo poche decine di chilometri di costa sul Golfo.",
+      "Una regione autonoma curda gode di ampi poteri nel nord.",
+      "Il suo nome greco antico significa «terra tra i fiumi»."
+    ],
+    "confusedWith": ["IRN", "SYR", "KWT", "JOR"]
+  },
+  "ISR": {
+    "fame": 2,
+    "landscape": "mediterranean",
+    "waters": ["Mar Mediterraneo", "Golfo di Aqaba", "Mar Rosso"],
+    "mountains": ["Monte Carmelo", "Monte Hermon (confine)", "Monti della Galilea", "Monte Meron"],
+    "rivers": ["Giordano (in parte)", "Yarkon", "Kishon"],
+    "lakes": ["Mar Morto (confine)", "Lago di Tiberiade"],
+    "islands": [],
+    "cities": ["Tel Aviv", "Haifa", "Be'er Sheva", "Eilat"],
+    "scripts": ["alfabeto ebraico", "alfabeto arabo"],
+    "colonial": { "ruler": "Regno Unito", "independence": 1948, "colonizer": false },
+    "history": [
+      { "y": 1897, "text": "Un congresso a Basilea promuove la nascita di un focolare nazionale per il popolo ebraico." },
+      { "y": 1948, "text": "Il 14 maggio, al termine del mandato britannico, viene proclamata la nascita dello Stato." },
+      { "y": 1979, "text": "Firma con l'Egitto il primo trattato di pace con un Paese arabo." }
+    ],
+    "culture": [
+      "La lingua ufficiale è l'ebraico, antica lingua sacra tornata all'uso quotidiano nell'epoca moderna.",
+      "Il kibbutz è una comunità agricola collettiva nata all'inizio del Novecento.",
+      "La fortezza di Masada, sopra il Mar Morto, è un sito UNESCO.",
+      "A Haifa i giardini bahá'í formano terrazze monumentali patrimonio UNESCO."
+    ],
+    "resources": ["potassa", "diamanti lavorati", "gas naturale offshore"],
+    "sectors": ["alta tecnologia e cybersicurezza", "diamanti", "farmaceutica"],
+    "special": [
+      "Sulle rive del Mar Morto si trova il punto più basso della terraferma del pianeta.",
+      "Non ha una costituzione unica scritta ma un insieme di Leggi fondamentali.",
+      "Ha accesso a due mari diversi: uno a ovest e uno a sud."
+    ],
+    "confusedWith": ["LBN", "JOR", "EGY", "SYR"]
+  },
+  "JOR": {
+    "fame": 3,
+    "landscape": "desert",
+    "waters": ["Golfo di Aqaba", "Mar Rosso"],
+    "mountains": ["Jabal Umm ad-Dami", "Monte Nebo"],
+    "rivers": ["Yarmuk (confine)", "Zarqa", "Wadi Mujib"],
+    "lakes": ["Mar Morto (confine)"],
+    "islands": [],
+    "cities": ["Zarqa", "Irbid", "Aqaba", "Madaba"],
+    "scripts": ["alfabeto arabo"],
+    "colonial": { "ruler": "Regno Unito", "independence": 1946, "colonizer": false },
+    "history": [
+      { "y": 1921, "text": "Sotto mandato britannico nasce un emirato guidato da Abdullah, della dinastia hascemita." },
+      { "y": 1946, "text": "Ottiene la piena indipendenza dal Regno Unito e il sovrano assume il titolo di re." },
+      { "y": 1994, "text": "Firma un trattato di pace con il vicino occidentale, secondo Paese arabo a farlo." }
+    ],
+    "culture": [
+      "Petra è una città scavata nella roccia rosa dai Nabatei, patrimonio UNESCO.",
+      "Il deserto del Wadi Rum, detto Valle della Luna, è un sito UNESCO misto.",
+      "Il mansaf è un piatto di agnello cotto in yogurt fermentato e servito su riso.",
+      "A Madaba un mosaico bizantino del VI secolo raffigura una mappa della Terra Santa."
+    ],
+    "resources": ["fosfati", "potassa"],
+    "sectors": ["turismo", "industria dei fosfati", "servizi"],
+    "special": [
+      "È una monarchia costituzionale guidata dalla dinastia hascemita.",
+      "Ha solo circa 26 km di costa, affacciata sul Golfo di Aqaba.",
+      "Condivide con un vicino occidentale la riva del lago salato più basso della Terra."
+    ],
+    "confusedWith": ["ISR", "SYR", "IRQ", "SAU"]
+  },
+  "JPN": {
+    "fame": 1,
+    "landscape": "archipelago",
+    "waters": ["Oceano Pacifico", "Mare del Giappone", "Mar Cinese Orientale", "Mare di Ochotsk", "Mare interno di Seto"],
+    "mountains": ["Monte Fuji", "Monte Ontake", "Monte Yari", "Monte Aso"],
+    "rivers": ["Shinano", "Tone", "Ishikari", "Kiso"],
+    "lakes": ["Lago Biwa", "Lago Kasumigaura", "Lago Towada"],
+    "islands": ["Honshu", "Hokkaido", "Kyushu", "Shikoku", "Okinawa"],
+    "cities": ["Osaka", "Kyoto", "Yokohama", "Nagoya"],
+    "scripts": ["caratteri cinesi", "hiragana", "katakana"],
+    "colonial": { "ruler": null, "independence": null, "colonizer": true },
+    "history": [
+      { "y": 1853, "text": "Le «navi nere» del commodoro Perry costringono il Paese ad aprirsi al commercio con l'Occidente." },
+      { "y": 1868, "text": "Una restaurazione imperiale pone fine allo shogunato e avvia una rapida modernizzazione." },
+      { "y": 1945, "text": "Due bombe atomiche colpiscono Hiroshima e Nagasaki ad agosto, poco prima della resa." }
+    ],
+    "culture": [
+      "Il sumo è un'antica forma di lotta con rituali shintoisti.",
+      "Il hanami è la tradizione di ammirare i ciliegi in fiore in primavera.",
+      "Il haiku è una forma poetica di tre versi di 5, 7 e 5 sillabe.",
+      "Il Shinkansen, il treno ad alta velocità inaugurato nel 1964, è un simbolo tecnologico."
+    ],
+    "resources": ["automobili e componenti", "macchinari industriali", "robotica"],
+    "sectors": ["industria automobilistica", "elettronica", "robotica"],
+    "special": [
+      "È un arcipelago di oltre seimila isole, con quattro isole principali.",
+      "Si trova sull'Anello di fuoco del Pacifico e subisce frequenti terremoti.",
+      "Il capo di Stato è l'unico al mondo a portare ancora il titolo di imperatore."
+    ],
+    "confusedWith": ["KOR", "CHN"]
+  },
+  "KAZ": {
+    "fame": 3,
+    "landscape": "steppe",
+    "waters": ["Mar Caspio", "Mar d'Aral (in parte)"],
+    "mountains": ["Tian Shan (in parte)", "Altai (in parte)", "Alatau di Dzungaria", "Khan Tengri (confine)"],
+    "rivers": ["Syr Darya", "Irtysh", "Ural", "Ili"],
+    "lakes": ["Lago Balkhash", "Lago Zaysan", "Lago Alakol"],
+    "islands": [],
+    "cities": ["Almaty", "Shymkent", "Karaganda", "Aktobe"],
+    "scripts": ["alfabeto cirillico"],
+    "colonial": { "ruler": "Unione Sovietica", "independence": 1991, "colonizer": false },
+    "history": [
+      { "y": 1949, "text": "Nel poligono di Semipalatinsk esplode la prima bomba atomica sovietica." },
+      { "y": 1961, "text": "Dal cosmodromo di Bajkonur parte la missione che porta il primo uomo nello spazio." },
+      { "y": 1991, "text": "È l'ultima repubblica sovietica a dichiarare l'indipendenza, il 16 dicembre." }
+    ],
+    "culture": [
+      "Il kumis è una bevanda a base di latte di cavalla fermentato.",
+      "La dombra è un liuto a due corde alla base della tradizione musicale.",
+      "La caccia con l'aquila reale è praticata da cacciatori a cavallo.",
+      "Il beshbarmak, «cinque dita», è un piatto di carne e pasta mangiato con le mani."
+    ],
+    "resources": ["petrolio", "uranio", "cromo"],
+    "sectors": ["idrocarburi", "industria mineraria", "cerealicoltura"],
+    "special": [
+      "È il Paese senza sbocco sul mare più grande del mondo.",
+      "Si estende tra Europa e Asia, con il fiume Ural come confine continentale convenzionale.",
+      "Ospita il più antico cosmodromo del mondo, affittato a una potenza vicina."
+    ],
+    "confusedWith": ["KGZ", "UZB", "TKM", "MNG"]
+  },
+  "KGZ": {
+    "fame": 4,
+    "landscape": "alpine",
+    "waters": [],
+    "mountains": ["Tian Shan", "Alai", "Jengish Chokusu (confine)", "Khan Tengri (confine)"],
+    "rivers": ["Naryn", "Chu", "Kara Darya"],
+    "lakes": ["Issyk-Kul", "Son-Kul", "Chatyr-Kul"],
+    "islands": [],
+    "cities": ["Osh", "Jalal-Abad", "Karakol", "Tokmok"],
+    "scripts": ["alfabeto cirillico"],
+    "colonial": { "ruler": "Unione Sovietica", "independence": 1991, "colonizer": false },
+    "history": [
+      { "y": 1876, "text": "Il khanato di Kokand viene annesso all'Impero russo, che assume il controllo della regione." },
+      { "y": 1991, "text": "Dichiara l'indipendenza dall'Unione Sovietica il 31 agosto." },
+      { "y": 2005, "text": "La cosiddetta Rivoluzione dei Tulipani costringe alle dimissioni il presidente in carica." }
+    ],
+    "culture": [
+      "L'epopea di Manas è un poema orale tra i più lunghi al mondo, riconosciuto dall'UNESCO.",
+      "Il kok-boru è un gioco a cavallo in cui due squadre si contendono una carcassa di capra.",
+      "Sulla bandiera è raffigurato il tündük, l'apertura sul tetto della yurta.",
+      "Le yurte sono ancora usate dai pastori nei pascoli estivi di montagna."
+    ],
+    "resources": ["oro", "mercurio", "energia idroelettrica"],
+    "sectors": ["estrazione dell'oro", "agricoltura e allevamento", "rimesse dei lavoratori all'estero"],
+    "special": [
+      "Più del 90% del territorio si trova sopra i 1.500 metri di altitudine.",
+      "Nella valle di Fergana ci sono enclavi di Paesi vicini incuneate nel suo territorio.",
+      "Non ha sbocco sul mare ed è dominato dalle montagne."
+    ],
+    "confusedWith": ["KAZ", "TJK", "UZB"]
+  },
+  "KHM": {
+    "fame": 3,
+    "landscape": "plains",
+    "waters": ["Golfo di Thailandia"],
+    "mountains": ["Monti Cardamomi", "Monti degli Elefanti", "Monti Dangrek", "Phnom Aural"],
+    "rivers": ["Mekong", "Tonle Sap", "Bassac", "Sangker"],
+    "lakes": ["Tonle Sap"],
+    "islands": ["Koh Rong", "Koh Rong Samloem", "Koh Tonsay"],
+    "cities": ["Battambang", "Siem Reap", "Sihanoukville", "Kampong Cham"],
+    "scripts": ["khmer"],
+    "colonial": { "ruler": "Francia", "independence": 1953, "colonizer": false },
+    "history": [
+      { "y": 802, "text": "Jayavarman II si proclama sovrano universale e fonda l'impero che costruirà i templi di Angkor." },
+      { "y": 1975, "text": "Il 17 aprile i Khmer Rossi prendono il potere e svuotano le città, avviando un regime di terrore." },
+      { "y": 1993, "text": "Elezioni sotto supervisione ONU restaurano la monarchia costituzionale." }
+    ],
+    "culture": [
+      "Il tempio di Angkor Wat, il maggiore monumento religioso al mondo, compare sulla bandiera.",
+      "La danza apsara, con costumi dorati e gesti codificati, è patrimonio UNESCO.",
+      "L'amok è un curry di pesce cotto a vapore in una foglia di banano.",
+      "Il Capodanno si festeggia ad aprile con tre giorni di celebrazioni."
+    ],
+    "resources": ["abbigliamento", "riso", "gomma"],
+    "sectors": ["tessile e abbigliamento", "turismo", "agricoltura (riso)"],
+    "special": [
+      "Nella stagione delle piogge il flusso di un affluente del Mekong si inverte e riempie un grande lago.",
+      "La sua bandiera raffigura un edificio, caso raro al mondo.",
+      "Accanto alla valuta locale circola ampiamente il dollaro statunitense."
+    ],
+    "confusedWith": ["THA", "LAO", "VNM"]
+  },
+  "KOR": {
+    "fame": 2,
+    "landscape": "coastal",
+    "waters": ["Mar Giallo", "Mar del Giappone", "Stretto di Corea"],
+    "mountains": ["Monte Hallasan", "Monti Taebaek", "Monte Seorak", "Monte Jiri"],
+    "rivers": ["Han", "Nakdong", "Geum", "Yeongsan"],
+    "lakes": [],
+    "islands": ["Jeju", "Ulleungdo", "Geoje", "Ganghwa"],
+    "cities": ["Busan", "Incheon", "Daegu", "Daejeon"],
+    "scripts": ["hangul"],
+    "colonial": { "ruler": "Giappone", "independence": 1945, "colonizer": false },
+    "history": [
+      { "y": 1446, "text": "Il re Sejong promulga l'alfabeto fonetico hangul, pensato per essere facile da imparare." },
+      { "y": 1950, "text": "Un attacco dal nord oltre il 38° parallelo dà inizio a una guerra che si ferma con l'armistizio del 1953." },
+      { "y": 1988, "text": "La capitale ospita le Olimpiadi estive, simbolo della rapida crescita economica." }
+    ],
+    "culture": [
+      "Il kimchi, cavolo fermentato con peperoncino, è patrimonio UNESCO.",
+      "Il taekwondo è un'arte marziale nata qui e diventata sport olimpico.",
+      "Il K-pop e le serie televisive hanno conquistato il pubblico mondiale.",
+      "L'hanbok è il tradizionale abito dai colori vivaci e dalle linee ampie."
+    ],
+    "resources": ["semiconduttori", "automobili", "navi"],
+    "sectors": ["elettronica e semiconduttori", "cantieristica navale", "industria automobilistica"],
+    "special": [
+      "Ha un solo confine terrestre, a nord, lungo una zona demilitarizzata lunga circa 250 km.",
+      "L'isola vulcanica di Jeju ospita un paesaggio UNESCO di crateri e tubi di lava."
+    ],
+    "confusedWith": ["PRK", "JPN", "CHN"]
+  },
+  "KWT": {
+    "fame": 4,
+    "landscape": "desert",
+    "waters": ["Golfo Persico"],
+    "mountains": [],
+    "rivers": [],
+    "lakes": [],
+    "islands": ["Bubiyan", "Failaka", "Warba"],
+    "cities": ["Hawalli", "Salmiya", "Al Jahra", "Ahmadi"],
+    "scripts": ["alfabeto arabo"],
+    "colonial": { "ruler": "Regno Unito", "independence": 1961, "colonizer": false },
+    "history": [
+      { "y": 1899, "text": "L'emiro firma un accordo di protezione con la Gran Bretagna, che controlla la politica estera." },
+      { "y": 1938, "text": "Viene scoperto il grande giacimento di Burgan, tra i maggiori al mondo." },
+      { "y": 1990, "text": "Il 2 agosto un vicino settentrionale invade l'emirato, dando origine alla Guerra del Golfo." }
+    ],
+    "culture": [
+      "I tuffatori di perle e le barche tradizionali dhow sono parte della memoria marinara.",
+      "Il machboos è un piatto di riso speziato con carne o pesce.",
+      "Il diwaniya è la riunione serale tradizionale in cui si discute di politica e società.",
+      "Sulla costa si estende una grande baia che protegge la parte settentrionale."
+    ],
+    "resources": ["petrolio", "gas naturale"],
+    "sectors": ["idrocarburi", "servizi finanziari", "petrolchimica"],
+    "special": [
+      "È una monarchia ereditaria con un parlamento eletto, caso raro nella penisola arabica.",
+      "Con un vicino meridionale condivideva una zona neutrale, divisa alla fine degli anni Sessanta.",
+      "La sua valuta ha uno dei valori unitari più alti al mondo."
+    ],
+    "confusedWith": ["BHR", "QAT", "SAU", "IRQ"]
+  },
+  "LAO": {
+    "fame": 4,
+    "landscape": "rainforest",
+    "waters": [],
+    "mountains": ["Phou Bia", "Catena Annamitica (confine)", "Phou Xai Lai Leng"],
+    "rivers": ["Mekong", "Nam Ou", "Nam Ngum", "Nam Theun"],
+    "lakes": ["Bacino di Nam Ngum"],
+    "islands": ["Si Phan Don"],
+    "cities": ["Luang Prabang", "Pakse", "Savannakhet", "Thakhek"],
+    "scripts": ["alfabeto lao"],
+    "colonial": { "ruler": "Francia", "independence": 1953, "colonizer": false },
+    "history": [
+      { "y": 1353, "text": "Fa Ngum fonda il regno detto del «milione di elefanti» e dell'ombrello bianco." },
+      { "y": 1893, "text": "Dopo un trattato imposto al Siam il territorio passa sotto protettorato francese." },
+      { "y": 1975, "text": "Il movimento comunista abolisce la monarchia e instaura una repubblica a partito unico." }
+    ],
+    "culture": [
+      "La città di Luang Prabang, con templi e case coloniali, è patrimonio UNESCO.",
+      "Nella Piana delle Giare sono sparse migliaia di giare di pietra di origine misteriosa.",
+      "Il riso glutinoso è l'alimento base, mangiato con le mani.",
+      "Ogni mattina i monaci buddisti raccolgono le offerte di cibo nella cerimonia del tak bat."
+    ],
+    "resources": ["energia idroelettrica", "rame", "oro"],
+    "sectors": ["idroelettrico", "industria mineraria", "agricoltura"],
+    "special": [
+      "È l'unico Stato del Sud-Est asiatico senza sbocco sul mare.",
+      "Il Mekong forma gran parte del confine con il vicino occidentale.",
+      "Tra il 1964 e il 1973 ha subito oltre due milioni di tonnellate di bombe statunitensi."
+    ],
+    "confusedWith": ["THA", "VNM", "KHM", "MMR"]
+  },
+  "LBN": {
+    "fame": 3,
+    "landscape": "mediterranean",
+    "waters": ["Mar Mediterraneo"],
+    "mountains": ["Qurnat as-Sawda", "Monte Hermon (confine)"],
+    "rivers": ["Litani", "Oronte (in parte)", "Nahr Ibrahim"],
+    "lakes": ["Lago Qaraoun"],
+    "islands": ["Isole delle Palme"],
+    "cities": ["Tripoli", "Sidone", "Tiro", "Zahle"],
+    "scripts": ["alfabeto arabo"],
+    "colonial": { "ruler": "Francia", "independence": 1943, "colonizer": false },
+    "history": [
+      { "y": 1860, "text": "Violenti scontri tra drusi e maroniti portano all'intervento francese e a uno status speciale per la regione." },
+      { "y": 1975, "text": "Scoppia una guerra civile che durerà quindici anni." },
+      { "y": 1989, "text": "L'Accordo di Taif pone le basi per la fine della guerra civile e ridistribuisce il potere tra le comunità." }
+    ],
+    "culture": [
+      "Un cedro campeggia al centro della bandiera.",
+      "Gli antichi Fenici di Biblo, Sidone e Tiro diffusero un alfabeto da cui derivano quelli moderni.",
+      "I templi romani di Baalbek sono tra i più grandi dell'antichità e sono patrimonio UNESCO.",
+      "Il tabbouleh, insalata di prezzemolo e bulgur, è un piatto celebre."
+    ],
+    "resources": ["frutta e agrumi", "vino", "gioielleria"],
+    "sectors": ["banche e servizi finanziari", "turismo", "agricoltura"],
+    "special": [
+      "Le cariche supreme dello Stato sono ripartite per confessione: presidente maronita, premier sunnita, presidente del parlamento sciita.",
+      "È un Paese piccolo, tra mare e montagna, dove si può passare da una cima innevata alla spiaggia in poche ore."
+    ],
+    "confusedWith": ["ISR", "SYR", "JOR", "CYP"]
+  }
+}

@@ -1,0 +1,11 @@
+node_modules
+.next
+.tools
+data/*.db*
+.env.local
+.env*.local
+.DS_Store
+*.tsbuildinfo
+*.zip
+data-src/*.geojson
+data-src/*.json

@@ -1,0 +1,9 @@
+node_modules
+.next
+.tools
+.git
+data/*.db*
+data-src
+.env*
+*.zip
+.DS_Store
